@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Arquivos compilados do Java
+*.class
+
+# Pastas de compilação
+out/
+target/
+build/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
